@@ -1,0 +1,151 @@
+模拟演练
+
+Mathematical Modelling Comprehensive Training
+
+Mathematical Modelling
+Comprehensive Training
+
+2025年12月20日星期六
+
+刘子
+
+1
+
+Modelling
+
+Mathematical Modelling Comprehensive Training
+Background
+ Seismic monitoring networks record waveform signals from both natural
+earthquakes and non-natural seismic events (e.g., explosions, mining-induced
+earthquakes, collapses)
+ Non-natural events may interfere with
+ Seismic catalog management
+ Seismicity assessment
+ Earthquake emergency response accuracy
+ Traditional approaches rely heavily on expert experience
+ Manual interpretation of waveform characteristics
+ Low efficiency with large numbers of stations and massive data
+ Strong subjectivity
+ Recent advances combine signal processing and machine learning
+ Exploit multi-dimensional seismic waveform features
+ Enable rapid discrimination between natural and non-natural events
+ Further detect unknown or anomalous seismic signals
+2025年12月20日星期六
+
+刘子
+
+2
+
+Modelling
+
+Mathematical Modelling Comprehensive Training
+Data Description：
+ Attachments 1–7：Waveform data of natural earthquake
+events (Magnitudes: 4.2, 5.0, 6.0, 6.4, 7.0, 7.4, 8.0)
+ Attachments 8：Waveform data of non-natural seismic
+events
+ Attachments 9：Test dataset waveform data (unknown
+magnitude)
+ All data are sampled at 200 Hz；Samples within the same
+attachment are recorded by different stations; All stations
+capture the same seismic event; Physical meaning of data is
+consistent (acceleration or velocity)。
+ Focal depth: m; Reservoir capacity 108m3。
+2025年12月20日星期六
+
+刘子
+
+3
+
+Modelling
+
+Mathematical Modelling Comprehensive Training
+Tasks：
+1. Extract representative waveform features from Attachments
+1–8 and construct an automated model to distinguish natural
+earthquakes from non-natural seismic events.
+2. Using waveform data with known magnitudes (Attachments
+1–7), develop a magnitude prediction model and apply it to
+estimate event magnitudes in Attachment 9.
+3. Based on Attachment 10, model the relationship between
+reservoir attributes (e.g., depth, capacity, fault type, tectonic
+activity) and earthquake magnitude, and provide reasonable
+physical interpretations.
+2025年12月20日星期六
+
+刘子
+
+4
+
+Modelling
+
+Mathematical Modelling Comprehensive Training
+Task 1：
+Extract representative waveform features from Attachments
+1–8 and construct an automated model to distinguish natural
+earthquakes from non-natural seismic events.
+
+Problem Analysis:：
+Problem 1 requires the construction of a seismic source
+attribute identification model that can accurately distinguish
+natural earthquake events from non-natural seismic events.
+2025年12月20日星期六
+
+刘子
+
+5
+
+Modelling
+
+Mathematical Modelling Comprehensive Training
+ Data Preprocessing：
+ For the seismic waveform data provided in Attachments 1–8,labels are
+assigned according to the corresponding event types
+ Events are classified into two categories:
+ Natural earthquakes (1)
+ Non-natural earthquakes (0)
+ Number of samples:
+20 × 7 + 30
+
+ Feature Extraction
+ Extracted features include:
+ Frequency-domain features
+(e.g., spectral features, band energy ratios)
+ Time-domain features
+
+(e.g., amplitude, waveform shape)
+ Statistical features
+
+(e.g., mean, variance, peak value)
+2025年12月20日星期六
+
+刘子
+
+6
+
+Modelling
+
+Mathematical Modelling Comprehensive Training
+ Model Selection and Training
+ Commonly used models include:
+Support Vector Machine (SVM), Random Forest, and Convolutional
+Neural Network (CNN)
+ Labeled seismic waveform data are used as the training set
+ Extracted features serve as model inputs
+ Natural earthquakes and non-natural earthquakes are used as
+class labels
+ Models are trained to learn the discrimination between the two
+event types
+
+ Model Evaluation and Optimization
+• A certain proportion of the data is used as a validation set for model
+evaluation
+• Evaluation metrics include:
+Accuracy，Recall，F1-score
+2025年12月20日星期六
+
+刘子
+
+7
+
+

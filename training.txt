@@ -1,0 +1,46 @@
+Mathematical Modelling Comprehensive
+Training
+Background
+ Seismic monitoring networks record waveform signals from both
+natural earthquakes and non-natural seismic events (e.g., explosions,
+mining-induced earthquakes, collapses)
+ Non-natural events may interfere with
+ Seismic catalog management
+ Seismicity assessment
+ Earthquake emergency response accuracy
+ Traditional approaches rely heavily on expert experience
+ Manual interpretation of waveform characteristics
+ Low efficiency with large numbers of stations and massive data
+ Strong subjectivity
+ Recent advances combine signal processing and machine learning
+ Exploit multi-dimensional seismic waveform features
+ Enable rapid discrimination between natural and non-natural
+events
+ Further detect unknown or anomalous seismic signals
+Data Description：
+ Attachments 1–7 ： Waveform data of natural earthquake events
+(Magnitudes: 4.2, 5.0, 6.0, 6.4, 7.0, 7.4, 8.0)
+ Attachments 8：Waveform data of non-natural seismic events
+ Attachments 9：Test dataset waveform data (unknown magnitude)
+ All data are sampled at 200 Hz ； Samples within the same attachment
+are recorded by different stations; All stations capture the same seismic
+event; Physical meaning of data is consistent (acceleration or velocity)。
+ Focal depth: m; Reservoir capacity 108m3。
+Tasks：
+1. Extract representative waveform features from Attachments 1–8 and
+construct an automated model to distinguish natural earthquakes from
+non-natural seismic events.
+2. Using waveform data with known magnitudes (Attachments 1–7),
+develop a magnitude prediction model and apply it to estimate event
+magnitudes in Attachment 9.
+3. Based on Attachment 10, model the relationship between reservoir
+attributes (e.g., depth, capacity, fault type, tectonic activity) and
+earthquake
+magnitude,
+and
+provide
+reasonable
+physical
+interpretations.
+
+
